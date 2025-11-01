@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JWT authentication</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Express JWT Authentication Demo</h1>
+
+    <div class="main-auth-container">
+        <!-- Registration Area -->
+        <div id="register-area" class="container">
+            <h2>Register</h2>
+            <form id="register-form">
+                <input type="text" id="reg-name" placeholder="Name">
+                <input type="email" id="reg-email" placeholder="Email" required>
+                <input type="password" id="reg-password" placeholder="Password" required>
+                <button type="submit">Register</button>
+            </form>
+            <p class="message success" id="register-success"></p>
+            <p class="error" id="register-error"></p>
+        </div>
+
+        <!--  Login Area -->
+        <div id="auth-area" class="container">
+            <h2>Login</h2>
+            <form id="login-form">
+                <input type="email" id="email" placeholder="Email" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p class="error" id="login-error"></p>
+        </div>
+    </div>
+
+    <!--  Protected Area -->
+    <div id="protected-area" class="container protected" style="display:none;">
+        <h2 id="welcome-message"></h2>
+        <button id="logout-button">Logout</button>
+
+        <hr>
+
+        <h3>Protected Users List</h3>
+        <button id="fetch-users-button">Load Users</button>
+        <p id="users-loading-error" class="error"></p>
+
+        <ul id="users-list">
+            <li>Data will appear here...</li>
+        </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
